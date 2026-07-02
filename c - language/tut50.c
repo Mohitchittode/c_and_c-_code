@@ -1,0 +1,1 @@
+solution of ex 8

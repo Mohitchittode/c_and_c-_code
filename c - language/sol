@@ -1,0 +1,267 @@
+// with argument and with return value
+// with argument and with return value
+
+/*PS C:\Users\sonal\c Tutorials>
+PS C:\Users\sonal\c Tutorials> gcc mul.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+Enter number a
+15
+Enter number b
+25
+The sum is 375
+PS C:\Users\sonal\c Tutorials> gcc size.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+7671168, Sizeof( char)
+PS C:\Users\sonal\c Tutorials> gcc sub,c
+gcc.exe: error: sub,c: No such file or directory
+gcc.exe: fatal error: no input files
+compilation terminated.
+PS C:\Users\sonal\c Tutorials> gcc sub.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+Enter number a
+15
+Enter number b
+5
+The sum is 10
+PS C:\Users\sonal\c Tutorials> gcc tut10.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+enter your age
+15
+you have entered 15 as your age
+  you cannot vote
+PS C:\Users\sonal\c Tutorials> gcc tut11.c
+PS C:\Users\sonal\c Tutorials> .\a.exe -o mohit
+enter your age
+15
+age is not 3,13,23
+PS C:\Users\sonal\c Tutorials> gcc tut13.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+enter 
+15
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+PS C:\Users\sonal\c Tutorials> gcc tut14.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+PS C:\Users\sonal\c Tutorials> gcc tut15.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+PS C:\Users\sonal\c Tutorials> gcc tut15,1.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+0
+ 01
+ 02
+ 03
+ 04
+ 05
+ 06
+ 07
+ 08
+ 09
+ 010
+ 011
+ 012
+ 013
+ 014
+ 015
+ 016
+ 017
+ 018
+ 019
+ 0
+PS C:\Users\sonal\c Tutorials> gcc tut15,2.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+0
+ 01
+ 02
+ 03
+ 04
+ 05
+ 06
+ 07
+ 08
+ 09
+ 010
+ 011
+ 012
+ 013
+ 014
+ 015
+ 016
+ 017
+ 018
+ 019
+ 0
+PS C:\Users\sonal\c Tutorials> gcc tut15,3.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+0
+ 01
+ 12
+ 23
+ 34
+ 45
+ 56
+ 67
+ 78
+ 89
+ 9
+PS C:\Users\sonal\c Tutorials> gcc tut15,4.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+0
+ 00
+ 10
+ 20
+ 30
+ 40
+ 50
+ 60
+ 70
+ 80
+ 9
+PS C:\Users\sonal\c Tutorials> gcc tut16.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+0
+Enter Your Age
+5
+1
+Enter Your Age
+6
+2
+Enter Your Age
+7
+3
+Enter Your Age
+11
+PS C:\Users\sonal\c Tutorials> gcc tut16,1.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+Iteration time 0
+Enter Your Age : 9
+Hey Guys
+This code is printed coz if condition is not satisfied.
+Checking Continue Statement
+
+PS C:\Users\sonal\c Tutorials> 5
+5
+PS C:\Users\sonal\c Tutorials> 45
+45
+PS C:\Users\sonal\c Tutorials> gcc tut16,2.c             
+PS C:\Users\sonal\c Tutorials> .\a.exe
+Hello World
+0
+Enter your age
+15
+1
+Enter your age
+48
+2
+Enter your age
+5
+we have not come accross any continue statementswe have not come accross any continue statementswe have not come accross any continue statementswe have not come accross any continue statementsHarry is a good boy3
+Enter your age
+15
+4
+Enter your age
+54
+5
+Enter your age
+54
+6
+Enter your age
+5
+we have not come accross any continue statementswe have not come accross any continue statementswe have not come accross any continue statementswe have not come accross any continue statementsHarry is a good boy7
+Enter your age
+65
+8
+Enter your age
+5
+we have not come accross any continue statementswe have not come accross any continue statementswe have not come accross any continue statementswe have not come accross any continue statementsHarry is a good boy9
+Enter your age
+5
+we have not come accross any continue statementswe have not come accross any continue statementswe have not come accross any continue statementswe have not come accross any continue statementsHarry is a good boy
+PS C:\Users\sonal\c Tutorials> gcc tut17.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+we are inside labelwe are at end
+PS C:\Users\sonal\c Tutorials> gcc tut17,1.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+0enter the number , enter 0 to exist
+15
+enter the number , enter 0 to exist
+15
+enter the number , enter 0 to exist
+0
+PS C:\Users\sonal\c Tutorials> gcc tut18.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+the value of a is 10.800000
+PS C:\Users\sonal\c Tutorials> gcc tut19.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+ the sum is 40
+
+PS C:\Users\sonal\c Tutorials> gcc tut19,1.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+**********
+PS C:\Users\sonal\c Tutorials> gcc tut19,2.c
+PS C:\Users\sonal\c Tutorials> .\a.exe
+enter a number19
+number 19
+PS C:\Users\sonal\c Tutorials>/*/
